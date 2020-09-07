@@ -17,6 +17,16 @@ python manage.py runserver
 ```
 python manage.py startapp myhome
 ```
+## create template folder with html file inside:
+put these lines into html file
+```
+    <p>
+      Welcome to Coding Infinite Homepage.
+    </p>
+```
+on the top of file add:
+import os
+and modifiy file whit this:
 ADD THIS LINE :'DIRS': [os.path.join(BASE_DIR, 'templates')],
 
 TEMPLATES = [
