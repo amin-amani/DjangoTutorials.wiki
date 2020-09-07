@@ -16,6 +16,9 @@ python manage.py runserver
 ## create app
 ```
 python manage.py startapp myhome
+
+## in myhome/view.py
+
 ```
 ## create template folder with html file inside:
 put these lines into html file
@@ -24,6 +27,7 @@ put these lines into html file
       Welcome to Coding Infinite Homepage.
     </p>
 ```
+in project folder/settings.py
 on the top of file add:
 import os
 and modifiy file whit this:
