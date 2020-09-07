@@ -36,10 +36,12 @@ TEMPLATES = [
 ]
 
 
-create url file in app folder
- touch urls.py
-
-add following
+## create url file in app folder
+```
+touch urls.py
+```
+## add following lines
+```
 from django.urls import path
 
 from .views import HomePageView
@@ -47,5 +49,4 @@ from .views import HomePageView
 urlpatterns = [
     path('', HomePageView.as_view(), name='home'),
 ]
-
-
+```
