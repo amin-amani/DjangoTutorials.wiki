@@ -1,0 +1,51 @@
+## create django project:
+```
+mkdir ~/django-test
+cd ~/django-test
+python3.6 -m venv webdevel
+source webdevel/bin/activate
+pip install django
+django-admin startproject djangoproject .
+python manage.py migrate
+python manage.py createsuperuser
+```
+## run as webserver
+```
+python manage.py runserver
+```
+## create app
+```
+python manage.py startapp myhome
+```
+ADD THIS LINE :'DIRS': [os.path.join(BASE_DIR, 'templates')],
+
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+	'DIRS': [os.path.join(BASE_DIR, 'templates')],
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+
+
+create url file in app folder
+ touch urls.py
+
+add following
+from django.urls import path
+
+from .views import HomePageView
+
+urlpatterns = [
+    path('', HomePageView.as_view(), name='home'),
+]
+
+
