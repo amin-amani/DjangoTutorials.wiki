@@ -16,6 +16,7 @@ python manage.py runserver
 ## create app
 ```
 python manage.py startapp myhome
+```
 add application name into project/settings.py
 here we add myhome
 ```
@@ -28,17 +29,6 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'myhome',
 ]
-```
-
-## in myhome/view.py
-
-```
-## create template folder with html file inside:
-put these lines into html file
-```
-    <p>
-      Welcome to Coding Infinite Homepage.
-    </p>
 ```
 in project folder/settings.py
 on the top of file add:
@@ -63,6 +53,17 @@ TEMPLATES = [
 ]
 
 
+
+
+
+
+## create template folder with html file inside:
+put these lines into html file
+```
+    <p>
+      Welcome to Coding Infinite Homepage.
+    </p>
+```
 ## create url file in app folder
 ```
 touch urls.py
