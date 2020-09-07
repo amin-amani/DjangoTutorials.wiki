@@ -90,3 +90,5 @@ urlpatterns = [
 
 ]
 ```
+ref:
+https://codinginfinite.com/login-page-django-authentication-tutorial-python/
