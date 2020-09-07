@@ -16,6 +16,19 @@ python manage.py runserver
 ## create app
 ```
 python manage.py startapp myhome
+add application name into project/settings.py
+here we add myhome
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'myhome',
+]
+```
 
 ## in myhome/view.py
 
