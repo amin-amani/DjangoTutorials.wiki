@@ -34,8 +34,12 @@ in project folder/settings.py
 on the top of file add:
 import os
 and modifiy file whit this:
-ADD THIS LINE :'DIRS': [os.path.join(BASE_DIR, 'templates')],
 
+```
+'DIRS': [os.path.join(BASE_DIR, 'templates')],
+```
+
+```
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
@@ -51,11 +55,7 @@ TEMPLATES = [
         },
     },
 ]
-
-
-
-
-
+```
 
 ## create template folder with html file inside:
 put these lines into html file
@@ -76,5 +76,17 @@ from .views import HomePageView
 
 urlpatterns = [
     path('', HomePageView.as_view(), name='home'),
+]
+```
+## in projec/urls.py add 
+```
+from django.contrib import admin
+from django.urls import path,include
+
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', include('myhome.urls')),
+
 ]
 ```
