@@ -25,18 +25,15 @@ Python 3.6.9 (default, Jul 17 2020, 12:50:27)
 Type "help", "copyright", "credits" or "license" for more information.
 (InteractiveConsole)
 >>> from polls.models import  Question
->>> Question.objects.all()
-<QuerySet []>
-
-# Create a new Question.
-# Support for time zones is enabled in the default settings file, so
-# Django expects a datetime with tzinfo for pub_date. Use timezone.now()
-# instead of datetime.datetime.now() and it will do the right thing.
+>>>  from django.utils import timezone
+  File "<console>", line 1
+    from django.utils import timezone
+    ^
+IndentationError: unexpected indent
 >>> from django.utils import timezone
 >>> q = Question(question_text="What's new?", pub_date=timezone.now())
-
-# Save the object into the database. You have to call save() explicitly.
 >>> q.save()
+
 ```
 ## we can read database via python shell
 ```
