@@ -25,11 +25,6 @@ Python 3.6.9 (default, Jul 17 2020, 12:50:27)
 Type "help", "copyright", "credits" or "license" for more information.
 (InteractiveConsole)
 >>> from polls.models import  Question
->>>  from django.utils import timezone
-  File "<console>", line 1
-    from django.utils import timezone
-    ^
-IndentationError: unexpected indent
 >>> from django.utils import timezone
 >>> q = Question(question_text="What's new?", pub_date=timezone.now())
 >>> q.save()
