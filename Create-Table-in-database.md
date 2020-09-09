@@ -1,3 +1,4 @@
+## put this part in app/manage.py
 ```
 from django.db import models
 
@@ -12,4 +13,18 @@ class Choice(models.Model):
     choice_text = models.CharField(max_length=200)
     votes = models.IntegerField(default=0)
 ```
-## python manage.py makemigrations polls
+## rebuild database 
+python manage.py makemigrations {appname}
+
+now we can read database via python shell
+```
+$ python manage.py shell
+Python 3.6.9 (default, Jul 17 2020, 12:50:27) 
+[GCC 8.4.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+(InteractiveConsole)
+>>> from polls.models import  Question
+>>> q = Question.objects.get(pk=1)
+>>> q.question_text
+"What's new? there!"
+```
