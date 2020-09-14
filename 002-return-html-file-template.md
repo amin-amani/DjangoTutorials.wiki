@@ -13,6 +13,7 @@ in  project_folder/templates/polls/index.html
 {% endif %}	
 ```
 ### write app/viwe like this
+
 ```
 from django.shortcuts import render
 
@@ -32,7 +33,7 @@ def index(request):
     }
     return HttpResponse(template.render(context, request))
 ```
-add this in setting.py
+### add this in setting.py
 ```
 'DIRS': [os.path.join(BASE_DIR, 'templates/polls/')],
 ```
