@@ -32,3 +32,7 @@ def index(request):
     }
     return HttpResponse(template.render(context, request))
 ```
+add this in setting.py
+```
+'DIRS': [os.path.join(BASE_DIR, 'templates/polls/')],
+```
