@@ -9,6 +9,10 @@ django-admin startproject djangoproject .
 python manage.py migrate
 python manage.py createsuperuser
 ```
+in windows use this command to activate:
+```
+webdevel\Scripts\activate.bat
+```
 ## run as webserver
 ```
 python manage.py runserver
