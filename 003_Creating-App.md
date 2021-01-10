@@ -2,6 +2,19 @@
 ```
 python manage.py startapp {appname}
 ```
+### add your app in setting.py
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'products',
+]
+```
+
 ### go tp app modles.py and edit this file
 ```
 class Product(models.Model):
@@ -13,4 +26,11 @@ class Product(models.Model):
 ```
 python manage.py makemigrations
 python manage.py makemigrate
+```
+go to admin.py in your app and write these:
+```
+from django.contrib import admin
+# Register your models here.
+from .models import Products
+admin.site.register(Products)
 ```
