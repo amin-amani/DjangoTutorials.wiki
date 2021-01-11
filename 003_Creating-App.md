@@ -25,7 +25,7 @@ class Product(models.Model):
 ### after use these commands to create and sync database with django
 ```
 python manage.py makemigrations
-python manage.py makemigrate
+python manage.py migrate --run-syncdb 
 ```
 go to admin.py in your app and write these:
 ```
