@@ -16,5 +16,16 @@ put these into HTML template file
 </body>
 </html>
 ``
+### for loop 
+```
+<ul>
+{% for data in datalist %}
+    <li>
+    {{data}}        
+    </li>
+{% endfor %}
+</ul>
+```
+
 ref:
 Built-in template tags and filters
