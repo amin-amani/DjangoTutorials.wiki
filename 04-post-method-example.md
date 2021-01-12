@@ -1,4 +1,5 @@
 
+### in your app in  view file add lines like this:
 ```
 from django.shortcuts import render,HttpResponse,redirect
 from django.contrib.auth import logout,login,authenticate
@@ -8,7 +9,7 @@ from django.contrib.auth.models import User
 from django.views.decorators.csrf import csrf_exempt
 
 # Create your views here.
-@csrf_exempt #forbidden (csrf cookie not set.) django
+@csrf_exempt #to prevent error forbidden (csrf cookie not set.) django
 def Login(request):
     if request.method == 'POST':
         user=authenticate(request,username=request.POST.get('username'),password=request.POST.get('password'))
