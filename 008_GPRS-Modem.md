@@ -20,3 +20,7 @@ Username = { }
 Password = { }
 Baud = 9600
 ```
+issue this command
+```
+wvdial 3gconnect
+```
