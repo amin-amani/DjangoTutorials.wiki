@@ -55,3 +55,16 @@ function loadDoc() {
 
 }
 ```
+
+in view.py 
+```
+def Login(request):
+    print('my req')
+    text = request.POST.get('test', 'd')
+    print('test=',text)
+    if text == 'test':
+        return HttpResponse("Test page?????")
+
+
+    return render(request,"index.html",{})
+```
