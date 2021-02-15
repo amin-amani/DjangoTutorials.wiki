@@ -55,12 +55,40 @@ function loadDoc() {
 
 }
 ```
+get method:
+```
+function loadDoc() {
 
+
+
+         var http = new XMLHttpRequest()
+        var url = "http://127.0.0.1:8000/"
+        var params = "?test=22"
+        http.open("GET", url+params, true);
+
+        // Send the proper header information along with the request
+        // http.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+        // http.setRequestHeader("Content-length", params.length);
+        // http.setRequestHeader("Connection", "close");
+
+         http.onreadystatechange = function() { // Call a function when the state changes.
+                    if (http.readyState == 4) {
+                        if (http.status == 200) {
+                            setText("server response received")
+                        } else {
+                            setText("server response error: " + http.status)
+                        }
+                    }
+                }
+        http.send();
+}
+```
 in view.py 
 ```
 def Login(request):
     print('my req')
-    text = request.POST.get('test', 'd')
+    text = request.POST.get('test', 'empty')
+    text = request.GET.get('test', 'empty')
     print('test=',text)
     if text == 'test':
         return HttpResponse("Test page?????")
