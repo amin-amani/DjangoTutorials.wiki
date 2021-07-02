@@ -1,7 +1,7 @@
 ### Loading Static files embedded in HTML files 
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/static_files.PNG) 
-at the end of seetings.py write these:
+at the end of seetings.py write these: (The `STATICFILES_DIRS` is the real address of the image file. The `STATIC_URL` is the address that appears in the user's URL and does not matter in practice.)
 ```
 STATICFILES_DIRS = [
     BASE_DIR / "static",
@@ -21,10 +21,7 @@ there is an example HTML files
     <title>MainPage</title>
   </head>
   <body>
-
-      {% comment %} <img src="{% static 'my_app/example.jpg' %}" alt="My image"> {% endcomment %}
       <img
-
         src="{% static '/1.png' %}"
        />
   </body>
