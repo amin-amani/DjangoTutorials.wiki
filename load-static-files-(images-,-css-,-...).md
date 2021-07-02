@@ -10,7 +10,7 @@ STATICFILES_DIRS = [
 ]
 STATIC_URL = '/static/'
 ```
-there is an example HTML files
+An example HTML files (Look at `{% load static %}` and `src` of the image:
 ```
 {% load static %}
 <!DOCTYPE html>
