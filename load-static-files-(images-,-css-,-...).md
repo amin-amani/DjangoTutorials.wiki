@@ -1,6 +1,6 @@
 ### Loading Static files embedded in HTML files 
 
- 
+![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/static_files.PNG) 
 at the end of seetings.py write these:
 ```
 STATICFILES_DIRS = [
