@@ -37,7 +37,7 @@ def homeRequest(request):
     return  render(request,'contact-us/index.html',{ 'PageName': 'contact-us'}) 
 ```
 
-Then define the complete page address in the HTML file like this (note: you cannot nest {{}} inside a {% %} tag):
+Then define the complete page address in the HTML file like this (note: you cannot nest {{ }} inside a {% %} tag):
 ```
 {% load static %}
 {% static "" as ROOT %}
