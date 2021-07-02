@@ -29,3 +29,20 @@ An example HTML file (Look at `{% load static %}` and `src` of the image)
 </html>
 
 ```
+
+### A clean way to put customized addresses in HTML
+In the `Views.py` define page address in a dictionary like this:
+```
+def homeRequest(request):
+    return  render(request,'contact-us/index.html',{ 'PageName': 'contact-us'}) 
+```
+
+Then define the complete page address in the HTML file like this (note: you cannot nest {{}} inside a {% %} tag):
+```
+{% load static %}
+{% static "" as ROOT %}
+.
+.
+.
+<img src="{{ROOT}}{{PageName}}assets/1.png" alt="" />
+```
