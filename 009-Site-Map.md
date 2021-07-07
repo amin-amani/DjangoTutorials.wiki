@@ -1,0 +1,1 @@
+Add 'django.contrib.sitemaps' to your INSTALLED_APPS setting.
