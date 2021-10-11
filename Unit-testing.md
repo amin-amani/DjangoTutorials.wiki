@@ -27,7 +27,11 @@ some assertions:
 
 ```
 def setUp():
+   #run befor starting other test functions
    self.client=Client()
+def tearDown():
+   #runs after running all test functions
+   pass
 def test_mytest():
    response=self.client.get()
    self.asserEquals(response.status_code,200)  #respnse is ok
