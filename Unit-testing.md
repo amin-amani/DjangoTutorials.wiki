@@ -38,3 +38,14 @@ def test_mytest(self):
    self.assertTemplateUsed(response,"somehtml.html")
 
 ```
+references:
+
+https://github.com/TheDumbfounds
+
+https://mailchi.mp/dea592ab3f6d/tips-for-getting-better-at-djang
+
+https://www.dideo.ir/v/yt/28zdhLPZ1Zk/python-selenium-tutorial-django-functional
+
+https://www.dideo.ir/v/yt/zUl-Tf-UEzw/django-testing-tutorial-testing-forms-%235
+
+https://www.dideo.ir/v/yt/IKnp2ckuhzg/django-testing-tutorial-testing-models-%234
