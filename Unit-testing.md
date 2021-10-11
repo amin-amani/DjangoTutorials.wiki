@@ -23,3 +23,14 @@ to run test:
 ```
 python3 manage.py test
 ```
+some assertions:
+
+```
+def setUp():
+   self.client=Client()
+def test_mytest():
+   response=self.client.get()
+   self.asserEquals(response.status_code,200)  #respnse is ok
+   self.assertTemplateUsed(response,"somehtml.html")
+
+```
