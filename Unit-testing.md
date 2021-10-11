@@ -26,13 +26,13 @@ python3 manage.py test
 some assertions:
 
 ```
-def setUp():
+def setUp(self):
    #run befor starting other test functions
    self.client=Client()
-def tearDown():
+def tearDown(self):
    #runs after running all test functions
    pass
-def test_mytest():
+def test_mytest(self):
    response=self.client.get()
    self.asserEquals(response.status_code,200)  #respnse is ok
    self.assertTemplateUsed(response,"somehtml.html")
