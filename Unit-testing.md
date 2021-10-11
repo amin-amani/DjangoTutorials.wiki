@@ -17,3 +17,9 @@ class TestUrls(SimpleTestCase):
     def test_list(self):
         assert 1 == 1
 ```
+
+to run test:
+
+```
+python3 manage.py test
+```
