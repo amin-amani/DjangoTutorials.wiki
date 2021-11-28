@@ -1,6 +1,6 @@
 create tests folder in the root of project
 
-create __init__.py file
+create `__init__.py` file
 
 craete test_{somtihng}.py file
 
