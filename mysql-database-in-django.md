@@ -23,6 +23,8 @@ python manage.py migrate
 ```
 mysql -u isorteri_admin -p
 
+use databasename
+
 SHOW DATABASES;
 
 SHOW TABLES;
