@@ -1,4 +1,4 @@
-## in orderr to create database and tables put this part in app/manage.py
+## in order to create database and tables put this part in app/models.py
 ```
 from django.db import models
 
