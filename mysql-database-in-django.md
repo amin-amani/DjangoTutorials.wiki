@@ -28,4 +28,6 @@ use databasename
 SHOW DATABASES;
 
 SHOW TABLES;
+
+INSERT INTO Homepage_registerorder (name, phoneNumber,device, date ) VALUES("Learn PHP","aapc" ,"+12125552368", NOW());
 ```
