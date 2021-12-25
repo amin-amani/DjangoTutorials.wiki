@@ -89,3 +89,13 @@ python manage.py migrate
 ```
 C:\Program Files\MySQL\MySQL Server 8.0\bin
 ```
+## Import and Export data
+backup database in `.sql` format
+
+Import: in mysql workbench, `administation` > `data import` > `self contained file` > `start import`
+
+![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-import.jpg)
+
+Export: `administation` > `data export` > `check database` > `self contained file` > `start export`
+
+![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-export.jpg)
