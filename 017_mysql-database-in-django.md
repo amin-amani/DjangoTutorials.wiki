@@ -58,7 +58,7 @@ then:
 python manage.py loaddata db.json
 ```
 if had problems in loading data like `Duplicate entry for key 'username'`, find that part in the `db.json` and remove it. then again run above command.
-## Initialize MySQL database manually
+## Setup MySQL manually
 > in Cpanel, the database is created with GUI.
 1. Install MySQL Community server from [here](https://dev.mysql.com/downloads/installer/)
 
@@ -84,4 +84,8 @@ FLUSH PRIVILEGES;
 ```
 python manage.py makemigrations
 python manage.py migrate
+```
+5. Add to path environment:
+```
+C:\Program Files\MySQL\MySQL Server 8.0\bin
 ```
