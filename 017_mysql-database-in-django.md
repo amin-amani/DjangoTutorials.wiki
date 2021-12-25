@@ -31,7 +31,7 @@ SHOW TABLES;
 
 INSERT INTO Homepage_registerorder (name, phoneNumber,device, date ) VALUES("Learn PHP","aapc" ,"+12125552368", NOW());
 ```
-to change character set to utf8 use below:
+### to change character set to utf8 use below:
 
 ```
 ALTER DATABASE isorteri_isorter CHARACTER SET utf8mb4 COLLATE utf8mb4_persian_ci;
@@ -58,4 +58,30 @@ then:
 python manage.py loaddata db.json
 ```
 if had problems in loading data like `Duplicate entry for key 'username'`, find that part in the `db.json` and remove it. then again run above command.
+## Initialize MySQL database manually
+> in Cpanel, the database is created with GUI.
+1. Install MySQL Community server from [here](https://dev.mysql.com/downloads/installer/)
 
+> You need VPN for installation.
+
+2. Make a database schema with the right database name:
+
+![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-schema.jpg)
+
+3. Create admin user, and give privileges:
+
+```
+CREATE USER 'isorteri_admin'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON * . * TO 'isorteri_admin'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-query.jpg)
+
+![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-user.jpg)
+
+4. Migrate:
+```
+python manage.py makemigrations
+python manage.py migrate
+```
