@@ -17,6 +17,15 @@ webdevel\Scripts\activate.bat
 ```
 python manage.py runserver
 ```
+## Access local server on other devices
+by default django does not let access from other computers in a local network. for this you can run the server this way:
+```
+python manage.py runserver 0.0.0.0:8000
+```
+then access the server with your IP address, like:
+```
+192.168.1.132:8000
+```
 ## create app
 ```
 python manage.py startapp myhome
