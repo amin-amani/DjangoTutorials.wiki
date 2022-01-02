@@ -27,6 +27,7 @@ def Utc2Tehran(date):
 ```
 datetime = datetime.datetime(year, month, day, hour, minute, second, tzinfo = tehran)
 ```
+or
 ```
 datetime = datetime.datetime.fromisoformat("2021-12-23 20:14:34")
 date = Utc2Tehran(date)
