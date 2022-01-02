@@ -37,3 +37,15 @@ The input should be a datetime object (made either with `datetime` or `jdatetime
 ```
 datetime = jdatetime.datetime.fromgregorian(datetime=date)
 ```
+## Now
+these are the same for `datetime` and `jdatetime`
+```
+DateTime = jdatetime.datetime.now()
+```
+> 1400-10-12 17:01:44.922324
+
+In standard format:
+```
+DateTime = jdatetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+```
+> 1400-10-12 17:01:44
