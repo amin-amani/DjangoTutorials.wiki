@@ -64,6 +64,8 @@ if had problems in loading data like `Duplicate entry for key 'username'`, find 
 
 > You need VPN for installation.
 
+> Best practice is to download the `web installer` and install: `server`, `shell`, `workbench`, `router`
+
 2. In MySQL Workbench, Make a database schema with the right database name:
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-schema.jpg)
