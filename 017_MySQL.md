@@ -64,7 +64,7 @@ if had problems in loading data like `Duplicate entry for key 'username'`, find 
 
 > You need VPN for installation.
 
-2. Make a database schema with the right database name:
+2. In MySQL Workbench, Make a database schema with the right database name:
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-schema.jpg)
 
@@ -85,9 +85,13 @@ FLUSH PRIVILEGES;
 python manage.py makemigrations
 python manage.py migrate
 ```
-5. Add to path environment:
+5. Add to path environment(Windows):
 ```
 C:\Program Files\MySQL\MySQL Server 8.0\bin
+```
+6. Install MySQL client for Django:
+```
+pip install mysqlclient
 ```
 ## Import and Export data
 backup database in `.sql` format
