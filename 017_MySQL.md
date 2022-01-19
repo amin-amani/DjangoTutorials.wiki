@@ -80,18 +80,18 @@ FLUSH PRIVILEGES;
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/mysql-user.jpg)
 
-4. Migrate:
+4. Install MySQL client for Django:
+```
+pip install mysqlclient
+```
+5. Migrate:
 ```
 python manage.py makemigrations
 python manage.py migrate
 ```
-5. Add to path environment(Windows):
+6. Add to path environment(Windows):
 ```
 C:\Program Files\MySQL\MySQL Server 8.0\bin
-```
-6. Install MySQL client for Django:
-```
-pip install mysqlclient
 ```
 ## Import and Export data
 backup database in `.sql` format
