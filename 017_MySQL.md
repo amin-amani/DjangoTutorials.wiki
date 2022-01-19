@@ -64,7 +64,7 @@ if had problems in loading data like `Duplicate entry for key 'username'`, find 
 
 > You need VPN for installation.
 
-> Best practice is to download the `web installer` and install: `server`, `shell`, `workbench`, `router`
+> Easy and safe way is to download the `web installer` and install: `server`, `shell`, `workbench`, `router`, and `python connector`
 
 2. In MySQL Workbench, Make a database schema with the right database name:
 
