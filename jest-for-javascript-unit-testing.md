@@ -14,9 +14,9 @@ npm i jest-cli -g
 ```
 
 
-create testcase  like {yourfilename}.test.js 
+create test case  like {yourfilename}.test.js 
 
-create file jest.config.js with following content
+create file jest.config.js with the following content
 
 ```
 // Sync object
@@ -46,7 +46,9 @@ module.exports = calcAdd;
 
 main.test.js
 ```
-
+/**
+ * @jest-environment jsdom
+ */
 const calcAdd = require("./code");
 test("Returns about-us for english language", () => {
     expect(calcAdd(1,3)).toBe(4);
@@ -59,6 +61,10 @@ to start test use this command:
 ```
 jest
 ```
+important notes:
+
+@jest-environment jsdom
+is mandatory to work with HTML elements inside test
 ref:
 
 https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
