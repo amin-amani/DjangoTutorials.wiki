@@ -34,6 +34,24 @@ const config = {
     };
   };
 ```
+main.js
+```
+function calcAdd(x,y)
+{
+return x+y
+
+}
+module.exports = calcAdd;
+```
+
+main.test.js
+```
+
+const calcAdd = require("./code");
+test("Returns about-us for english language", () => {
+    expect(calcAdd(1,3)).toBe(4);
+});
+```
 
 
 to start test use this command:
