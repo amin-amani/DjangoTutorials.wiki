@@ -10,10 +10,41 @@ nvm install v14.10.0
 installing framework
 ```
 npm i jest --save-dev
+npm i jest-cli -g
 ```
 
+
+create testcase  like {yourfilename}.test.js 
+
+create file jest.config.js with following content
+
+```
+// Sync object
+/** @type {import('@jest/types').Config.InitialOptions} */
+const config = {
+    verbose: true,
+  };
+  
+  module.exports = config;
+  
+  // Or async function
+  module.exports = async () => {
+    return {
+      verbose: true,
+    };
+  };
+```
+
+
+to start test use this command:
+
+```
+jest
+```
 ref:
 
 https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
+
+https://jestjs.io/docs/next/configuration
 
 https://www.freecodecamp.org/news/how-to-start-unit-testing-javascript/
