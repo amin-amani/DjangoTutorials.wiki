@@ -63,8 +63,12 @@ jest
 ```
 important notes:
 
+To work with HTML elements inside the test use the following notation on the top of test file
+
 @jest-environment jsdom
-is mandatory to work with HTML elements inside test
+
+
+
 ref:
 
 https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
