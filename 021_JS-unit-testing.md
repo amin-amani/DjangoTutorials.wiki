@@ -54,7 +54,22 @@ test("Returns about-us for english language", () => {
     expect(calcAdd(1,3)).toBe(4);
 });
 ```
-
+## Working with modules
+if you have modules and `import` and `export` them, jest cannot recognize them, so install `babel`:
+```
+npm install --save-dev jest @babel/plugin-transform-modules-commonjs
+```
+add a `.babelrc` to your project and add to it:
+```
+{
+  "env": {
+    "test": {
+      "plugins": ["@babel/plugin-transform-modules-commonjs"]
+    }
+  }
+}
+```
+[reference](https://how-to.dev/how-to-set-up-jest-for-es-module)
 
 to start test use this command:
 
