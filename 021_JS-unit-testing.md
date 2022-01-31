@@ -69,6 +69,14 @@ add a `.babelrc` to your project and add to it:
   }
 }
 ```
+define tests like:
+```
+describe("function a", () => {
+  it("should return expected value", () => {
+    expect(calcAdd(1, 3)).toEqual(4);
+  });
+});
+```
 [reference](https://how-to.dev/how-to-set-up-jest-for-es-module)
 
 to start test use this command:
