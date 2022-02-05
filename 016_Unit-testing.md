@@ -40,8 +40,7 @@ def test_mytest(self):
 ```
 ## Mock request
 ```
-from django.test import TestCase , RequestFactory
-from django.test import SimpleTestCase
+from django.test import SimpleTestCase, TestCase , RequestFactory
 from Homepage.views import myFunction, myView
 
 self.factory = RequestFactory()
