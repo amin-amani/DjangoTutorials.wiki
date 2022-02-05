@@ -1,8 +1,8 @@
-create tests folder in the root of project
+create `tests` folder in the root of project
 
 create `__init__.py` file
 
-craete test_{somtihng}.py file
+create test_{somtihng}.py file
 
 write these in file in this case we have 
 
@@ -37,6 +37,30 @@ def test_mytest(self):
    self.asserEquals(response.status_code,200)  #respnse is ok
    self.assertTemplateUsed(response,"somehtml.html")
 
+```
+## Mock request
+```
+from django.test import TestCase , RequestFactory
+from django.test import SimpleTestCase
+from Homepage.views import myFunction, myView
+
+self.factory = RequestFactory()
+self.user = User.objects.create_user(
+            username='user', password='password')
+```
+Mock a GET request:
+```
+    def test_page_alive(self):
+        request = self.factory.get('/page')
+        request.user = self.user
+        response = myView(request)
+        assert response.status_code == 200
+```
+Mock a POST request:
+```
+    def test_empty_label(self):
+        request = self.factory.post('/page', {'key': 'value'})
+        assert myFunction(request)=="Some response"
 ```
 references:
 
