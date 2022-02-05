@@ -33,7 +33,7 @@ const config = {
     };
   };
 ```
-create a babel.config.json file with the following:
+create a `babel.config.json` file with the following:
 ```
 {
   "presets": ["@babel/preset-env"]
@@ -61,29 +61,28 @@ test("Add Function", () => {
 ```
 or
 ```
+/**
+ * @jest-environment jsdom
+ */
+import { calcAdd } from "./code";
 describe("function a", () => {
   it("should return expected value", () => {
     expect(calcAdd(1, 3)).toEqual(4);
   });
 });
 ```
-[reference](https://how-to.dev/how-to-set-up-jest-for-es-module)
+
 ## Run
 to start test use this command:
 ```
 jest
 ```
-important notes:
 
-To work with HTML elements inside the test use the following notation on the top of test file
+reference:
 
-```
-@jest-environment jsdom
-```
+https://how-to.dev/how-to-set-up-jest-for-es-module
 
-ref:
-
-[Reference](https://github.com/facebook/jest/issues/9395#issuecomment-583799300)
+https://github.com/facebook/jest/issues/9395#issuecomment-583799300
 
 https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
 
