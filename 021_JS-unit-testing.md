@@ -90,6 +90,23 @@ To work with HTML elements inside the test use the following notation on the top
 
 @jest-environment jsdom
 
+## Modules Testing
+```
+npm i --save-dev jest babel-jest @babel/preset-env
+```
+add the follow to the module.exports in your jest.config.js
+```
+transform: {
+    "^.+\\.jsx?$": "babel-jest"
+  },
+```
+create a babel.config.json file with the following
+```
+{
+  "presets": ["@babel/preset-env"]
+}
+```
+[Reference](https://github.com/facebook/jest/issues/9395#issuecomment-583799300)
 
 
 ref:
