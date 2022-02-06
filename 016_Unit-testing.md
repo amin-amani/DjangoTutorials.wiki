@@ -20,10 +20,12 @@ class TestUrls(SimpleTestCase):
 ```
 def setUp(self):
    #run befor starting other test functions
-   self.client=Client()
+   pass
+
 def tearDown(self):
    #runs after running all test functions
    pass
+
 def test_mytest(self):
    response=self.client.get()
    self.asserEquals(response.status_code,200)  #respnse is ok
