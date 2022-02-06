@@ -75,10 +75,11 @@ def test_page_alive(self):
     response = myView(request)
     assert response.status_code == 200
 ```
-Use anonymous user:
+## Anonymous user:
 ```
 request.user = AnonymousUser
 ```
+## Redirects
 Check redirects from `myView` to `/newpage`:
 ```
 from django.test import Client
