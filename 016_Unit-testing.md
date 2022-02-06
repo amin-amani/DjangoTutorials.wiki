@@ -1,30 +1,22 @@
+## Configuration
 create `tests` folder in the root of project
 
 create `__init__.py` file
 
-create test_{somtihng}.py file
+create `test_{somtihng}.py` file
 
-write these in file in this case we have 
-
+## Simple test
 ```
 
 from django.test import TestCase
 from django.test import SimpleTestCase
 from django.urls import reverse, resolve
 
-
 class TestUrls(SimpleTestCase):
     def test_list(self):
         assert 1 == 1
 ```
-
-to run test:
-
-```
-python3 manage.py test
-```
-some assertions:
-
+## Structure
 ```
 def setUp(self):
    #run befor starting other test functions
@@ -38,6 +30,18 @@ def test_mytest(self):
    self.assertTemplateUsed(response,"somehtml.html")
 
 ```
+## Run test
+```
+python3 manage.py test
+```
+Increase test speed:
+```
+python manage.py test --parallel
+```
+Using `TestCase` creates mock databases. For speeding up, you can avoid destroying databases:
+```
+python manage.py test --keepdb --parallel
+```
 ## Mock request
 ```
 from django.test import SimpleTestCase, TestCase , RequestFactory
@@ -49,17 +53,38 @@ self.user = User.objects.create_user(
 ```
 Mock a GET request:
 ```
-    def test_page_alive(self):
-        request = self.factory.get('/page')
-        request.user = self.user
-        response = myView(request)
-        assert response.status_code == 200
+def test_page_alive(self):
+    request = self.factory.get('/page')
+    request.user = self.user
+    response = myView(request)
+    assert response.status_code == 200
 ```
 Mock a POST request:
 ```
-    def test_empty_label(self):
-        request = self.factory.post('/page', {'key': 'value'})
-        assert myFunction(request)=="Some response"
+def test_empty_label(self):
+    request = self.factory.post('/page', {'key': 'value'})
+    assert myFunction(request)=="Some response"
+```
+## Page status response
+```
+def test_page_alive(self):
+    request = self.factory.get('/page')
+    request.user = self.user
+    response = myView(request)
+    assert response.status_code == 200
+```
+Use anonymous user:
+```
+request.user = AnonymousUser
+```
+Check redirects from `myView` to `/newpage`:
+```
+from django.test import Client
+
+response = myView(request)
+response.client = Client()
+self.assertRedirects(response, '/newpage', status_code=302,
+                     target_status_code=200, fetch_redirect_response=True)
 ```
 references:
 
