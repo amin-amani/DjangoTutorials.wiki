@@ -42,3 +42,16 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> q.question_text
 "What's new? there!"
 ```
+## Field Types
+### Image
+Install Pillow:
+```
+pip install Pillow
+```
+in models.py:
+```
+class ImageLabels(models.Model):
+    DateTime = models.DateTimeField()
+    UserName = models.CharField(max_length=40)
+    Image = models.ImageField(upload_to='static/annotation-dataset/')
+```
