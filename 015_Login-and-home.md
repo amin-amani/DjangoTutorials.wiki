@@ -229,14 +229,14 @@ STATIC_URL = '/static/'
         return redirect('/')
 ```
 ## use one of these:
-### 1. redirect to login on page request
-> add a `next` parameter in `page view`:
+> adding a `next` parameter in `page view`:
+### 1. redirect to login page on page request
 ```
     if request.user.is_anonymous:
         escapedURL = request.get_full_path()
         return redirect(f'/login/?next={escapedURL}')
 ```
-### 2. redirect to login page on button press (pass the page address to html)
+### 2. redirect to login page on button press (should pass the page address to html)
 ```
     {% if user.is_authenticated %}
     <a href="/logout?next={{PageAddress}}">
