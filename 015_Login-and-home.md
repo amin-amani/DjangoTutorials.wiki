@@ -1,10 +1,11 @@
-# it is home page
+# Basic definitions:
+## HTML (home page):
 ```
 <!DOCTYPE html>
 <html>
 <body>
 <h1>Home</h1>
-<p>thi is home message:{{request.user}}</p>
+<p>this is home message:{{request.user}}</p>
 <a href="http://127.0.0.1:8000/logout">Logout</a>
 <ul>
   <li>Coffee</li>
@@ -21,7 +22,7 @@
 </body>
 </html>
 ```
-it is login page
+## HTML (login page):
 ```
     <div id="content-container" class="container p-none">
         <div class="lgn-container col-lg-8">
@@ -54,8 +55,7 @@ it is login page
         </div>
     </div>
 ```
-
-it is viwe.py
+## Views.py:
 ```
 from django.http import response
 from django.shortcuts import render,HttpResponse,redirect
@@ -89,6 +89,7 @@ def LoginRequest(request):
     else:
         return  render(request,'Home.html',{})    
 ```
+## urls.py:
 ```
 from django.contrib import admin
 from django.urls import path
@@ -104,6 +105,7 @@ urlpatterns = [
 ]
 
 ```
+## settings.py:
 ```
 
 from pathlib import Path
@@ -218,3 +220,31 @@ USE_TZ = True
 STATIC_URL = '/static/'
 
 ```
+# Return back to first page after login/logout
+## check `next` parameter in `login/logout view`:
+```
+    if request.GET.get('next'):
+        return HttpResponseRedirect(request.GET.get('next'))
+    else:
+        return redirect('/')
+```
+## use one of these:
+### 1. redirect to login on page request
+> add a `next` parameter in `page view`:
+```
+    if request.user.is_anonymous:
+        escapedURL = request.get_full_path()
+        return redirect(f'/login/?next={escapedURL}')
+```
+### 2. redirect to login page on button press (pass the page address to html)
+```
+    {% if user.is_authenticated %}
+    <a href="/logout?next={{PageAddress}}">
+       <p class="login">Hi {{request.user}}, Logout</p>
+    </a>
+    {% else %}
+    <a href="/login?next={{PageAddress}}">
+       <p class="login">Login</p>
+    </a>
+    {% endif %}
+``` 
