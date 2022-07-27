@@ -89,6 +89,21 @@ response.client = Client()
 self.assertRedirects(response, '/newpage', status_code=302,
                      target_status_code=200, fetch_redirect_response=True)
 ```
+## Sessions
+init session from client:
+```
+session = self.client.session
+session.save()
+```
+do not use `request factory`:
+```
+request = self.factory.post('/', ajaxData)
+```
+instead use `client`:
+```
+request = self.client.post("/", ajaxData)
+```
+
 references:
 
 https://github.com/TheDumbfounds
