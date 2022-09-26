@@ -10,9 +10,15 @@ nvm install v14.10.0
 ## installing framework
 ```
 npm i jest-cli -g
-npm i --save-dev jest babel-jest @babel/preset-env
+npm i --save-dev jest babel-jest @babel/preset-env jest-environment-jsdom canvas
 ```
 ## Configuration
+### Automatic
+```
+jest --init
+npm init
+```
+### Manual
 create file `jest.config.js` with the following content:
 ```
 // Sync object
