@@ -1,5 +1,8 @@
-### STATIC_ROOT
-whenever you run the command `python manage.py collectstatic`, django copies your static files (where is the source?) to `STATIC_ROOT` directory. `STATIC_ROOT` is the place that django uses to load static files from. 
+### How it works
+whenever you run the command `python manage.py collectstatic`, django copies your static files from `STATICFILES_DIRS` to `STATIC_ROOT` directory. 
+
+- `STATIC_ROOT` is the place that django uses to load static files from at runtime.
+- `STATICFILES_DIRS` is the place that django collects files from.
 
 when you want to load a resource in your html (like a css or image), you need to give the address of that file relative to `STATIC_ROOT` directory.
 
