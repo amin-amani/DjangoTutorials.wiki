@@ -1,3 +1,20 @@
+### STATIC_ROOT
+whenever you run the command `python manage.py collectstatic`, django copies your static files (where is the source?) to `STATIC_ROOT` directory. `STATIC_ROOT` is the place that django uses to load static files from. 
+
+when you want to load a resource in your html (like a css or image), you need to give the address of that file relative to `STATIC_ROOT` directory.
+
+example:
+```
+STATIC_ROOT = '/var/www/website/static/'
+```
+consider you have an image in:
+```
+/var/www/website/static/page/img.jpg
+```
+so in html, you should reference it like:
+```
+<img src="static/page/img.jpg">
+```
 ### Loading Static files embedded in HTML files 
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/static_files.PNG)
