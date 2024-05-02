@@ -18,6 +18,23 @@ so in html, you should reference it like:
 ```
 <img src="static/page/img.jpg">
 ```
+### Solving not updating static files issue
+in django whenever you run `collectstatic`, it does not update the modified files because they have the same name. to solve this you can use the `whitenoise` static storage backend.
+```
+pip install whitenoise==5.1.0
+```
+then add this to INSTALLED_APPS:
+```
+'whitenoise.runserver_nostatic'
+```
+and add this to MIDDLEWARE:
+```
+'whitenoise.middleware.WhiteNoiseMiddleware'
+```
+and add this to the end of settings.py:
+```
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+```
 ### Loading Static files embedded in HTML files 
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/static_files.PNG)
