@@ -35,6 +35,7 @@ and add this to the end of settings.py:
 ```
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 ```
+[reference](https://dev.to/learndjango/django-static-files-tutorial-1fg7)
 ### Loading Static files embedded in HTML files 
 
 ![](https://github.com/amin-amani/DjangoTutorials/blob/master/DOC/static_files.PNG)
